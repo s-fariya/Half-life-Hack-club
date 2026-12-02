@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmuuqts2q09nm01smpbmahk6r)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A tiny motion-controlled digital pet, basically a desktop Tamagotchi. Totally not a Starboy.
+> Starbie is a custom desktop companion PCB built using a Seeed XIAO ESP32-C3. Following the project guide, I routed and fabricated a custom PCB to create a motion-reactive digital pet (totally not a Starboy!). It features an MPU-6050 6-axis gyro/accelerometer for motion tracking, a DHT11 sensor for environment data, a 0.96" OLED display, a Cherry MX switch, and an EC11 rotary encoder for user input.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
